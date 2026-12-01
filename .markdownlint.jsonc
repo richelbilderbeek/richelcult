@@ -1,0 +1,16 @@
+// Configuration of the Markdown linter, adapted from
+// https://github.com/richelbilderbeek/games
+{
+  // Default state for all rules
+  "default": true,
+
+  // MkDocs assumes 4 spaces for indentation.
+  "MD007": { "indent": 4 },
+
+  // The RichelCult texts are poems and stories,
+  // converted from HTML: do not limit the line length
+  "MD013": false,
+
+  // MD055/table-pipe-style : Table pipe style
+  "MD055": false
+}
