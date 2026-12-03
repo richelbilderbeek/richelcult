@@ -40,6 +40,7 @@ If you think this is bad, you should have read the stuff I left out.
 - [Letter to the magazine 'Maria'](letter_maria.md)
 - [Levend Cluedo](https://github.com/richelbilderbeek/LevendCluedo)
 - [Lievelingsmolecuul](lievelingsmolecuul.md)
+- [Minecraft sword](minecraft_sword.md)
 - [Ode aan Optimus Prime](ode_aan_optimus_prime.md)
 - [Other pictures](other_pictures.md)
 - [Pi Approximation Day](https://github.com/richelbilderbeek/pi_approximation_day)
