@@ -4,6 +4,11 @@ site_url = "https://richelbilderbeek.github.io/richelcult/"
 repo_url = "https://github.com/richelbilderbeek/richelcult"
 edit_uri = "blob/main/docs/"
 
+# Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
+extra_javascript = [
+  "javascripts/goatcounter.js",
+]
+
 nav = [
   { "Start" = "README.md" },
   { "Als ik jou was" = "als_ik_jou_was.md" },
