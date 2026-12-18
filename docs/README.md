@@ -44,7 +44,7 @@ If you think this is bad, you should have read the stuff I left out.
 - [Ode aan Optimus Prime](ode_aan_optimus_prime.md)
 - [Other pictures](other_pictures.md)
 - [Pi Approximation Day](https://github.com/richelbilderbeek/pi_approximation_day)
-- [PiClock](https://github.com/richelbilderbeek/PiClock)
+- [PiClock](https://github.com/richelbilderbeek/pi_clock)
 - [Pi Day](https://github.com/richelbilderbeek/pi_day)
 - [Post-it pixel art](post_it_pixel_art.md)
 - [Serine](serine.md)
