@@ -1,6 +1,8 @@
 # RichelCult
 
-A selection of the cult I, Richèl Bilderbeek, have produced.
+A selection of the cult I,
+[Richèl Bilderbeek](https://richelbilderbeek.github.io/richelbilderbeek/),
+have produced.
 If you think this is bad, you should have read the stuff I left out.
 
 - [Als ik jou was](als_ik_jou_was.md)
