@@ -16,7 +16,6 @@ If you think this is bad, you should have read the stuff I left out.
 - [Bol.com review: Dove for Men 'Clean Comfort'](dove_men_care_clean_comfort_core_pack_geschenkset.md)
 - [Bol.com review: Koenig HDMI 1.3 cable](konig_hdmi_1_3_kabel.md)
 - [Bol.com review: Weber Smokey Joe Premium BBQ for wood](weber_smokey_joe_premium_houtskoolbarbecue.md)
-- [Brief aan het tijdschrift 'Vrijmetselarij'](letter_vrijmetselarij.md)
 - [Celebrations](celebrations.md)
 - [De Drie Theaterwetten](de_drie_theaterwetten.md)
 - [Dear Mrs X](dear_mrs_x.md)
