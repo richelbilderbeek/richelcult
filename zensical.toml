@@ -60,6 +60,7 @@ nav = [
   { "Waterplas" = "waterplas.md" },
   { "Whiteboard wiper" = "whiteboard_wiper.md" },
   { "Wolken" = "wolken.md" },
+  { "About me" = "about_me.md" },
 ]
 
 [project.theme]
